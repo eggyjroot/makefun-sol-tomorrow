@@ -1,7 +1,7 @@
 """SOL Tomorrow entry: writes the one-sentence call to /output/entry.txt."""
 from pathlib import Path
 
-ENTRY = "SOL Fri $58.55: 76% trapped $63.27, whales 21% long, $36.2M longs/$4.8M; core<.3% fades $60.18-$60.63 $49M, unwind;.3%+ breaks $58.99;$58.26 holds, else $58.12."
+ENTRY = "SOL Fri $58.85: 76% trapped $63.27, whales 21% long, $26.3M longs/$7.7M; core<.3% fades $60.48-$61.24, unwind;.3%+ breaks $59.44;$58.85 $17M holds, else $58.12."
 
 def main() -> None:
     # Competition gate: the entry sentence must fit 1-160 characters.
